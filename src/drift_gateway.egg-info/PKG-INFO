@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: drift-gateway
+Version: 0.1.0
+Summary: 医保编码版本漂移治理网关
+Requires-Python: >=3.10
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: typer
+Requires-Dist: rich
+Requires-Dist: pydantic
+Requires-Dist: sqlalchemy
+Requires-Dist: sqlite-utils
+Requires-Dist: pytest
+Requires-Dist: httpx
+Requires-Dist: toml

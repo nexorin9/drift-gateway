@@ -1,0 +1,27 @@
+# drift-gateway configuration
+# These values can be overridden by environment variables
+
+[drift]
+# Drift detection threshold (0.0 - 1.0)
+drift_threshold = 0.05
+
+[alerts]
+# Alert cooldown period in seconds (prevents duplicate alerts)
+alert_cooldown_seconds = 300
+
+[lineage]
+# How many days to retain lineage records
+lineage_retention_days = 365
+
+[settlement]
+# Buffer days for coexistence period detection
+coexistence_buffer_days = 30
+
+[snapshot]
+# How many days to retain version snapshots
+snapshot_retention_days = 365
+
+[server]
+# Default host and port
+host = "0.0.0.0"
+port = 8000

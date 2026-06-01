@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+typer
+rich
+pydantic
+sqlalchemy
+sqlite-utils
+pytest
+httpx
+toml

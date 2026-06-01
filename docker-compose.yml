@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  drift-gateway:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: drift-gateway
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - drift_db:/app/data
+    environment:
+      - CONFIG_PATH=/app/config.toml
+      - DB_PATH=/app/data/drift.db
+      - PYTHONPATH=/app
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+
+volumes:
+  drift_db:
+    name: drift_gateway_db
